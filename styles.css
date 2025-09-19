@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #e0e0e0;
+}
+.container { text-align: center; }
+h1 { font-family: Arial, sans-serif; color: #333; }
+#gameCanvas { border: 3px solid #333; background-color: #000; }
+#score { font-family: Arial, sans-serif; font-size: 20px; margin-top: 10px; color: #333; }
+@keyframes blink { 0% { opacity: 1; } 50% { opacity: 0.5; } 100% { opacity: 1; } }
+.food { animation: blink 0.8s infinite; }
